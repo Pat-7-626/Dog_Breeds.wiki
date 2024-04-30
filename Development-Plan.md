@@ -1,6 +1,5 @@
-# The project will be developed in 1 week iterations. (Monday to Sunday)
-
-# The work done is going to be reviewed every Sunday.
+**The project will be developed in 1 week iterations. (Monday to Sunday)**
+**The work done is going to be reviewed every Sunday.**
 
 
 | Week  | Major Work                                      | Milestone                                   |
