@@ -1,5 +1,5 @@
-| Feature        | Description                                 |
-|----------------|----------------------------------------------|
-| Header Row 1   | This is the content for the first cell.      |
-| Header Row 2   | This cell can span multiple lines like this.  |
-|                | Here's the continuation of the cell content. |
+| Week  | Major Work                                      | Milestone                                   |
+|-------|-------------------------------------------------|---------------------------------------------|
+| 1     |Test a python module to read and create the data structures require for this project, then design the classes and create a UML class diagram.|UML Class diagram of this project.|
+| 2     |Design a GUI and create a simple version of this project.|The simple version.|
+| 3     |Implement the program to the finished version of this project.|The finished program of this project.|
