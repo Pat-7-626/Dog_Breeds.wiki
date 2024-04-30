@@ -1,1 +1,8 @@
-Welcome to the Dog_Breeds wiki!
+Project Proposal
+
+Development Plan
+
+Design Documents and UML Diagrams
+
+How to Install
+
