@@ -2,7 +2,7 @@
 
 [Development Plan](https://github.com/Pat-7-626/Dog_Breeds/wiki/Development-Plan)
 
-UML Diagrams
+UML Diagram
 
 Sequence diagram
 
