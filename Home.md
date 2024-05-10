@@ -2,7 +2,7 @@
 ---
 [Development Plan](https://github.com/Pat-7-626/Dog_Breeds/wiki/Development-Plan)
 ---
-UML Diagram and Sequence diagram
+[UML Diagram and Sequence diagram](https://github.com/Pat-7-626/Dog_Breeds/blob/main/README.md)
 ---
 ## How to install and run the program:
 - Clone the repository 
