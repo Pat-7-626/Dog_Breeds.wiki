@@ -1,0 +1,11 @@
+## How to install and run the program:
+- Clone the repository 
+  - git clone https://github.com/Pat-7-626/Dog_Breeds.git
+- Change your directory to Dog Breeds
+  - cd Dog_Breeds
+- Create a virtual environment: 
+  - python -m venv env
+- Install all requirements.txt
+  - pip install -r requirements.txt
+- Run the program
+  - python main.py
